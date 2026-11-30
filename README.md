@@ -9,3 +9,5 @@ mkdir -p ~/.local/share/applications
 printf '[Desktop Entry]\nName=Krasiovskia AES Demand\nComment=Krasiovskia AES Demand Program\nExec=/usr/lib/jvm/java-25-openjdk/bin/java -jar "%s/Downloads/Krasiovskia_AES-Demand_Program/Krasiovskia_AES-Demand_Program.jar"\nPath=%s/Downloads/Krasiovskia_AES-Demand_Program\nIcon=%s/Downloads/Krasiovskia_AES-Demand_Program/icon.png\nTerminal=false\nType=Application\nCategories=Game;\n' "$HOME" "$HOME" "$HOME" > ~/.local/share/applications/krasiovskia-aes-demand.desktop
 update-desktop-database ~/.local/share/applications
 ENGLISH VERSION IS  LINE 8
+
+AVAIBLE ONLY FOR DEVELOPER PURPORSES 
